@@ -1,7 +1,7 @@
 name: sixhour-12
 on:
   schedule:
-    - cron: '5 18 * * 0'  # 每周一（UTC时间周日23点）运行，对应北京时间周一早上7点
+    - cron: '5 16 * * 0'  # 每周一（UTC时间周日23点）运行，对应北京时间周一早上7点
   workflow_dispatch:  # 允许手动触发
 jobs:
   build:
@@ -17,7 +17,7 @@ jobs:
       run: Expand-Archive ngrok.zip
 
     - name: Auth ngrok
-      run: .\ngrok\ngrok.exe authtoken 25fsnuNYQMFP9XEY9OGwu3NnuJ2_d5vBPTBmrvycud9qNaxk
+      run: .\ngrok\ngrok.exe authtoken 2ay5Zmd9ansfl9FCLdcuY9jaWFr_cUhYu47NXsXuX7kkrqUb
 
     - name: Enable TS
       run: Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -Value 0
