@@ -43,6 +43,7 @@ run_ftp "if0_43616528" "iUp0E7YkM8gaWYX"    "mirror -R ./wwwww htdocs/230130; mr
 run_ftp "if0_43675857" "DfJrmcYz0IR"    "mirror -R ./wwwww htdocs/230130; mrm htdocs/230130/*.json.*"
 run_ftp "if0_43675880" "ejOh8d1vfxwxhO6"    "mirror -R ./wwwww htdocs/230130; mrm htdocs/230130/*.json.*; mirror -R ./2026 htdocs/2026; mrm htdocs/2026/*.pdf.*"
 run_ftp "if0_43676597" "wsXhNwb3yvTGAb"    "mirror -R ./wwwww htdocs/230130; mrm htdocs/230130/*.json.*"
+run_ftp "IF0_43682875" "Ia2eNAbK5B"    "mirror -R ./wwwww htdocs/230130; mrm htdocs/230130/*.json.*"
 
 # 4. 最后收尾
 rm -rf *.json.*
