@@ -46,4 +46,4 @@ run_ftp "if0_43676597" "wsXhNwb3yvTGAb"    "mirror -R ./wwwww htdocs/230130; mrm
 run_ftp "IF0_43682875" "Ia2eNAbK5B"    "mirror -R ./wwwww htdocs/230130; mrm htdocs/230130/*.json.*"
 
 # 4. 最后收尾
-rm -rf *.json.*
+rm -rf *.json
